@@ -1,7 +1,7 @@
 <div align="center">
 <img src="https://www.gitskins.com/readme-assets/resume-wave.svg" width="100%" alt="" />
 <h1>Kuiliga Dieudonné Armel NONGUIERMA</h1>
-<p><b>Civil Engineer</b></p>
+<p><b>Civil Engineer/Frontend or full-stack Engineer </b></p>
 <p><a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Civil%20Engineer" alt="" /></a></p>
 <p><img src="https://img.shields.io/badge/Location-Ouagadougou-4c1d95?style=flat&amp;labelColor=1e1b4b&amp;logo=googlemaps&amp;logoColor=white" alt="Location: Ouagadougou" /></p>
 <p><a href="https://github.com/nkdarmel"><img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="GitHub: Follow" /></a></p>
